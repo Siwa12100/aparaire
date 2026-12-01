@@ -423,11 +423,7 @@ public final class WhitelistManager implements Listener{
         }
 
         if (!plugin.getConfig().getBoolean("protections.vehicles.restrict_minecarts", false) &&
-            (vehicleType == EntityType.MINECART ||
-             vehicleType == EntityType.MINECART_CHEST ||
-             vehicleType == EntityType.MINECART_FURNACE ||
-             vehicleType == EntityType.MINECART_HOPPER ||
-             vehicleType == EntityType.MINECART_TNT)) {
+            vehicleType.name().contains("MINECART")) {
             return true;
         }
 
@@ -634,5 +630,4 @@ public final class WhitelistManager implements Listener{
     private boolean isSystemEnabled() {
         return plugin.getConfig().getBoolean("whitelist.enabled", true);
     }
-
 }

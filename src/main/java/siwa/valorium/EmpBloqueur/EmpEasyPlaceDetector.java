@@ -557,7 +557,8 @@ public final class EmpEasyPlaceDetector implements Listener {
         }
 
         // Bambou et propagule mangrove (fermes à bois / végétal)
-        return type == Material.BAMBOO;
+        return type == Material.BAMBOO 
+            || type == Material.MANGROVE_PROPAGULE;
     }
 
 }
